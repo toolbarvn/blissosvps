@@ -19,9 +19,9 @@
   idx.workspace.onStart = {
     run-ngrok = ''
       cd /usr
-      cp /home/user/blissosvps/run.sh /run.sh
-      chmod +x /run.sh
-      bash /run.sh
+      cp /home/user/blissosvps/main.sh /main.sh
+      chmod +x /main.sh
+      bash /main.sh
     '';
   };
   # Biến môi trường (an toàn với IDX)
