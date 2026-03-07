@@ -10,11 +10,8 @@
     wget
 
     # Tunnel
-    android-tools-adb
-
-    #
     curl
-    
+ 
   ];
   idx.workspace.onStart = {
     run-ngrok = ''
